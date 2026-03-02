@@ -309,3 +309,30 @@ Bu rehberi tamamladıysan artık Docker ile:
 - CI/CD pipeline kur (GitHub Actions)
 - Docker Swarm veya Kubernetes cluster'ı dene
 - Production deployment yap
+
+---
+
+## 🎓 Alıştırmalar
+
+1. Bir Dockerfile'ı alpine base image'e çevir ve boyut karşılaştır
+2. `.dockerignore` dosyası oluştur ve gereksiz dosyaları hariç tut
+3. Multi-stage build ile image boyutunu %50+ küçült
+4. Dockerfile'da non-root user kullan
+5. Trivy ile image güvenlik taraması yap
+6. Secret'ları Docker secrets veya environment'tan oku (koda gömme)
+7. Healthcheck ekle ve container'ın otomatik restart ettiğini gör
+8. Resource limit belirle: memory 512MB, CPU 1 core
+9. Read-only filesystem kullan
+10. Image'ı SBOM (Software Bill of Materials) ile tara
+
+---
+
+**Tebrikler! Docker'ın temellerini tamamladın!** 🎉
+
+Artık production'da güvenli ve optimize edilmiş container'lar çalıştırabilirsin.
+
+➡️ **Sonraki Bölümler:**
+- [09-Troubleshooting.md](09-Troubleshooting.md) → Hata giderme
+- [10-Monitoring-Logging.md](10-Monitoring-Logging.md) → İzleme ve loglama
+- [11-Kubernetes-Giris.md](11-Kubernetes-Giris.md) → Container orchestration
+- [12-CI-CD-Pipelines.md](12-CI-CD-Pipelines.md) → Otomatik deployment

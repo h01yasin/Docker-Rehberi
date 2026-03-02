@@ -301,4 +301,17 @@ USER appuser
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. Python Flask uygulaması için Dockerfile yaz
+2. Multi-stage build ile Node.js uygulaması oluştur (build + production stage)
+3. `.dockerignore` dosyası ekle ve `node_modules/`, `.git/` klasörlerini hariç tut
+4. Healthcheck ekle: `curl -f http://localhost:3000/health || exit 1`
+5. Non-root user (`USER node`) kullanarak güvenli image oluştur
+6. ENV ile environment variable tanımla ve container başlatırken override et
+7. İki farklı Dockerfile yaz: development ve production için
+8. ENTRYPOINT ve CMD farkını pratik yaparak test et
+
+---
+
 ➡️ Sonraki Bölüm: **04-Volume-ve-Network.md**

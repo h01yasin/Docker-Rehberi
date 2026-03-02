@@ -389,4 +389,17 @@ docker compose up -d
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. WordPress + MySQL stack'i Docker Compose ile kur
+2. Environment variable'ları `.env` dosyasına taşı
+3. `depends_on` ile servis sıralaması ekle
+4. `docker compose logs -f` ile tüm servislerin loglarını takip et
+5. Production için ayrı `docker-compose.prod.yml` dosyası oluştur
+6. Healthcheck ekle ve `depends_on` ile `condition: service_healthy` kullan
+7. Compose ile 3-tier mimari oluştur: frontend (nginx) + backend (node) + database (postgres)
+8. `docker compose scale backend=3` ile backend'i ölçeklendir
+
+---
+
 ➡️ Sonraki Bölüm: **06-Gercek-Proje.md**

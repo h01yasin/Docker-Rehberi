@@ -122,4 +122,15 @@ Bu komut:
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. **Docker versiyonunu kontrol et** ve ekran görüntüsü al
+2. **hello-world** container'ını çalıştır ve çıktıyı incele
+3. **nginx** image'ını indir (`docker pull nginx`)
+4. Container ve VM arasındaki farkları kendi cümlelerinle yaz
+5. Docker Hub'da **postgres** image'ını ara ve versiyonlarını listele
+6. Docker'ın 3 ana bileşenini (Image, Container, Registry) açıkla
+
+---
+
 ➡️ Sonraki Bölüm: **02-Temel-Komutlar.md**

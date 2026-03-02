@@ -186,4 +186,16 @@ docker stop ab3f  # tam ID yazmak zorunda değilsin
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. **nginx** container'ı başlat, port 8080'de yayınla
+2. Container içine gir (`exec`) ve `ls /usr/share/nginx/html` komutunu çalıştır
+3. Çalışan tüm container'ları listele ve CPU/Memory kullanımlarını gör (`stats`)
+4. Bir container'ın son 50 log satırını görüntüle
+5. Tüm durmuş container'ları tek komutla sil
+6. `docker system df` ile disk kullanımını kontrol et ve temizlik yap
+7. **alpine** image'ı ile interaktif bir container başlat ve içinde `apk add curl` ile curl kur
+
+---
+
 ➡️ Sonraki Bölüm: **03-Dockerfile.md**

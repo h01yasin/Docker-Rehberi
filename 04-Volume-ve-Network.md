@@ -261,4 +261,16 @@ docker exec pinger ping -c 3 pingee  # isimle ping at!
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. Named volume oluştur ve PostgreSQL container'ına bağla, verilerin kalıcı olduğunu test et
+2. Bind mount kullanarak bir HTML dosyasını nginx'e bağla ve değişikliklerin canlı yansıdığını gör
+3. Custom bridge network oluştur ve iki container'ı bu network'e bağla, birbirlerine ping at
+4. `docker network inspect` ile network detaylarını incele
+5. Bir container'ı birden fazla network'e bağla
+6. Volume backup al: `docker run --rm --volumes-from db -v $(pwd):/backup alpine tar cvf /backup/db-backup.tar /var/lib/postgresql/data`
+7. Tmpfs mount kullanarak geçici veri sakla
+
+---
+
 ➡️ Sonraki Bölüm: **05-Docker-Compose.md**

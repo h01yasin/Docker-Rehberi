@@ -230,4 +230,18 @@ docker run -d \
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. Docker Hub hesabı oluştur ve ilk image'ını push et
+2. README ve açıklama ekle
+3. GitHub Actions ile otomatik build pipeline kur
+4. Multi-architecture image oluştur (amd64 + arm64)
+5. Private Docker Hub repository oluştur ve push et
+6. GitHub Container Registry (ghcr.io) kullan
+7. Local private registry kur ve image push/pull yap
+8. Image'a tag stratejisi uygula: `latest`, `v1.0.0`, `sha-abc123`
+9. Docker Hub'da automated build ayarla
+
+---
+
 ➡️ Sonraki Bölüm: **08-Best-Practices-ve-Guvenlik.md**

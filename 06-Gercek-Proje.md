@@ -362,4 +362,18 @@ docker compose up --build
 
 ---
 
+## 🎓 Alıştırmalar
+
+1. Projeyi sıfırdan kur ve çalıştır
+2. Backend'e yeni bir endpoint ekle: `GET /api/users`
+3. Frontend'de yeni bir sayfa oluştur
+4. PostgreSQL'e pgAdmin ekle (docker-compose.yml'e yeni servis)
+5. Redis cache katmanı ekle
+6. Nginx'e SSL sertifikası ekle (self-signed)
+7. Production docker-compose dosyasında environment'ları ayır
+8. Database migration scripti yaz ve container başlarken otomatik çalıştır
+9. Backup container'ı ekle (cronjob ile otomatik backup)
+
+---
+
 ➡️ Sonraki Bölüm: **07-Registry-ve-Hub.md**
