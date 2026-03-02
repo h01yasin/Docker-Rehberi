@@ -98,7 +98,7 @@ docker compose up -d
 docker system prune -f
 ```
 
---✅ **12 kapsamlı bölüm**, **3500+ satır** içerik
+✅ **12 kapsamlı bölüm**, **5,484 satır** içerik
 - ✅ Her bölümün sonunda **pratik alıştırmalar**
 - ✅ Gerçek dünya örnekleri ve **production-ready** kodlar
 - ✅ Tüm örnekler **Windows**, **Mac** ve **Linux**'ta çalışır
@@ -112,7 +112,7 @@ docker system prune -f
 
 **Toplam:**
 - 📚 12 detaylı bölüm
-- 📝 3500+ satır kod ve açıklama
+- 📝 5,484 satır kod ve açıklama
 - 🎓 100+ pratik alıştırma
 - 💻 10+ gerçek proje örneği
 - 🔒 Güvenlik ve best practices
@@ -135,9 +135,8 @@ Bu rehber eğitim amaçlı hazırlanmıştır ve açık kaynaklıdır.
 
 ---
 
-*Rehber sürekli güncel tutulmaktadır. Docker versiyonu: 25+*
-*Son güncelleme: Mart 2026
+**Son güncelleme:** Mart 2026  
+**Docker versiyonu:** 25+  
+**Toplam içerik:** 5,484 satır
 
----
-
-*Rehber sürekli güncel tutulmaktadır. Docker versiyonu: 25+*
+🐳 **Mutlu Docker yolculukları!**
